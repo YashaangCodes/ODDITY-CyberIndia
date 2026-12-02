@@ -4,8 +4,6 @@
 
 **A rule-based digital threat investigation platform built to identify suspicious messages, URLs, and phone numbers using indicators inspired by Indian scam patterns.**
 
-[Live Demo](YOUR_LIVE_DEMO_URL) · [Report a Bug](YOUR_GITHUB_ISSUES_URL) · [Explore the Source Code](YOUR_GITHUB_REPOSITORY_URL)
-
 ---
 
 ## About the Project
