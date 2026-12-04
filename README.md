@@ -10,9 +10,15 @@
 
 Explore ODDITY Cyber India's investigation interface, featuring message, URL, and phone number analysis with a consistent dark-mode experience.
 
-\<p align="center">   \<img src="assets/screenshots/home.png" width="49%" alt="ODDITY Home Dashboard" />   \<img src="assets/screenshots/message-analyzer.png" width="49%" alt="ODDITY Message Analyzer" /> \</p>
+<p align="center">
+  <img src="assets/screenshots/home.png" width="49%" alt="ODDITY Home Dashboard" />
+  <img src="assets/screenshots/message-analyzer.png" width="49%" alt="ODDITY Message Analyzer" />
+</p>
 
-\<p align="center">   \<img src="assets/screenshots/url-analyzer.png" width="49%" alt="ODDITY URL Analyzer" />   \<img src="assets/screenshots/phone-analyzer.png" width="49%" alt="ODDITY Phone Analyzer" /> \</p>
+<p align="center">
+  <img src="assets/screenshots/url-analyzer.png" width="49%" alt="ODDITY URL Analyzer" />
+  <img src="assets/screenshots/phone-analyzer.png" width="49%" alt="ODDITY Phone Analyzer" />
+</p>
 
 ---
 
