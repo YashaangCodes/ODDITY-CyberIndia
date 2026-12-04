@@ -2,7 +2,7 @@
 
 ### Find what doesn't fit.
 
-**A rule-based digital threat investigation platform built to identify suspicious messages, URLs, and phone numbers using indicators inspired by Indian scam patterns.**
+**A rule-based digital threat investigation platform that helps users examine suspicious messages, URLs, and phone numbers using indicators inspired by Indian scam patterns.**
 
 ---
 
@@ -10,16 +10,23 @@
 
 ODDITY Cyber India is a digital threat investigation and scam-awareness platform designed to help users examine suspicious digital content before interacting with it.
 
-In an environment where phishing messages, fraudulent links, impersonation attempts, and phone-based scams are increasingly common, identifying warning signs can make a significant difference.
+Phishing messages, fraudulent links, impersonation attempts, and phone-based scams often rely on urgency, deception, and misplaced trust. ODDITY aims to make some of the warning signs easier to recognize.
 
-ODDITY provides three independent analysis tools that examine submitted content against predefined detection rules, identify suspicious indicators, calculate risk scores, and present understandable explanations.
+The platform brings together three analysis modules:
 
-Rather than simply labelling something as safe or dangerous, ODDITY aims to help users understand **what doesn't fit and why.**
+- **Message Analyzer:** Implemented and usable for examining suspicious message content.
+- **URL Analyzer:** Implemented and usable for examining suspicious URL characteristics.
+- **Phone Analyzer:** Experimental and currently under development/testing.
+
+The analyzers use predefined rules and available reputation indicators to identify potential warning signs and return an explainable risk assessment. ODDITY is an investigation aid, not an authority that can determine with certainty whether something is safe or malicious.
+
+The goal is simple: help users understand **what doesn't fit and why.**
 
 ## Features
 
 ### 1. Message Analyzer
-Examines suspicious messages and identifies indicators commonly associated with fraudulent communication.
+
+Examines submitted message content for indicators commonly associated with fraudulent communication.
 
 - Detects suspicious credential and OTP requests.
 - Identifies urgency and pressure-based language.
@@ -27,8 +34,11 @@ Examines suspicious messages and identifies indicators commonly associated with 
 - Examines combinations of suspicious indicators.
 - Generates a risk assessment with supporting evidence.
 
+**Status:** Implemented and usable. Results are rule-based and should be treated as indicators, not definitive verdicts.
+
 ### 2. URL Analyzer
-Examines URLs for structural irregularities and suspicious characteristics.
+
+Examines URLs for structural irregularities and characteristics that may be associated with phishing or impersonation.
 
 - URL validation and normalization.
 - HTTPS and domain-structure checks.
@@ -40,8 +50,11 @@ Examines URLs for structural irregularities and suspicious characteristics.
 - Redirect and URL user-information checks.
 - Risk assessment with explanatory indicators.
 
+**Status:** Implemented and usable. A URL that receives a low-risk score is not guaranteed to be legitimate or harmless.
+
 ### 3. Phone Analyzer
-Evaluates phone numbers using validation, normalization, and available reputation indicators.
+
+Designed to evaluate phone numbers using validation, normalization, and available reputation indicators.
 
 - Phone number validation.
 - Number normalization.
@@ -49,16 +62,18 @@ Evaluates phone numbers using validation, normalization, and available reputatio
 - Reputation-based assessment.
 - Risk scoring and supporting explanations.
 
+**Status:** Experimental and under development/testing. Its data coverage and assessment logic are still being evaluated. Treat its output as preliminary.
+
 ## How It Works
 
 ODDITY follows a frontend-backend architecture.
 
-1. The user selects an analyzer and submits suspicious content.
+1. The user selects an analyzer and submits content for examination.
 2. The React frontend sends the input to the corresponding FastAPI endpoint.
-3. The backend processes the input using its dedicated analysis engine.
+3. The backend processes the input using the relevant analysis module.
 4. Detection rules and available reputation indicators are evaluated.
 5. The backend returns a structured analysis response.
-6. The frontend presents the risk assessment and supporting evidence.
+6. The frontend presents the risk assessment and supporting indicators.
 
 The analysis logic resides in the backend. The frontend is responsible for collecting input and presenting results.
 
@@ -127,7 +142,7 @@ ODDITY-CyberIndia/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/YashaangCodes/ODDITY-CyberIndia.git
 cd ODDITY-CyberIndia
 ```
 
@@ -135,7 +150,6 @@ cd ODDITY-CyberIndia
 
 ```bash
 cd backend
-
 python -m venv .venv
 ```
 
@@ -173,7 +187,6 @@ Open another terminal:
 
 ```bash
 cd frontend
-
 npm install
 ```
 
@@ -199,27 +212,33 @@ Frontend: `http://localhost:5173`
 | GET | `/health` | Health check |
 | POST | `/api/v1/analyze/message` | Message analysis |
 | POST | `/api/v1/analyze/url` | URL analysis |
-| POST | `/api/v1/analyze/phone` | Phone analysis |
+| POST | `/api/v1/analyze/phone` | Phone analysis (experimental) |
 
 Interactive API documentation is available through FastAPI's Swagger UI at `/docs`.
 
 ## Project Scope and Limitations
 
-ODDITY Cyber India is an educational investigation and scam-awareness project.
+ODDITY Cyber India is an educational investigation and scam-awareness prototype.
 
-- Detection is based on predefined rules and available reputation data.
-- It does not guarantee detection of every scam or malicious link.
+- Detection relies on predefined rules and the reputation data available to the application.
+- It may produce false positives or false negatives.
+- It does not guarantee detection of every scam, phishing attempt, or malicious link.
 - A low-risk result does not guarantee that submitted content is safe.
 - Reputation data may be limited and may include demonstration or synthetic entries.
-- The platform does not replace professional cybersecurity tools or independent verification.
+- The Phone Analyzer is experimental and its results are especially subject to change while testing continues.
+- The platform does not replace professional cybersecurity tools, trusted security advice, or independent verification.
 
-**Always exercise caution before sharing personal information, OTPs, passwords, or financial details.**
+**Never share passwords, OTPs, banking credentials, or other sensitive information based solely on an ODDITY result. Verify suspicious requests through an official, independently obtained channel.**
 
 ## Project Status
 
-Developed as a college project to explore practical applications of cybersecurity concepts, rule-based detection, API development, and frontend-backend integration.
+ODDITY Cyber India is a college project exploring practical applications of cybersecurity concepts, rule-based detection, API development, and frontend-backend integration.
 
-The project is preserved as a completed academic implementation and demonstration.
+- **Message Analyzer:** Implemented and usable.
+- **URL Analyzer:** Implemented and usable.
+- **Phone Analyzer:** Under development/testing.
+
+The project is an evolving academic prototype. Features, detection rules, and data coverage may change as development and testing continue.
 
 ## Acknowledgements
 
@@ -227,4 +246,4 @@ Built with curiosity, experimentation, and the goal of making digital threat awa
 
 ---
 
-**ODDITY Cyber India — Find what doesn't fit.**
+**ODDITY Cyber India | Find what doesn't fit.**
